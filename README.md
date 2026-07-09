@@ -156,21 +156,20 @@ streamlit run app.py
 
 ---
 
-## 📷 Screenshots
+## Application Screenshots
 
-Create a folder named **screenshots** and add images such as:
-
-```
-screenshots/
-│
-├── home.png
-├── analytics.png
-├── prediction.png
-```
-
-Then update this section after capturing screenshots.
+### Home Page
+![Home Page](assets/home_page.png)
 
 ---
+
+### Prediction
+![Prediction](assets/prediction.png)
+
+---
+
+### Dataset Analytics
+![Analytics](assets/analytics.png)
 
 ## 📄 License
 
